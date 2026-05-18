@@ -59,7 +59,7 @@ public class PostChallengeActivity extends AppCompatActivity {
                     .addOnFailureListener(e -> {
                         Toast.makeText(this,
                                 e.getMessage(),
-                                Toast.LENGTH_LONG).show();
+                                Toast.LENGTH_LONG).show();git --version
                     });
         });
     }

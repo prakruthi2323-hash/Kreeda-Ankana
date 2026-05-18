@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Kreeda-Ankana</string>
+    <string name="tagline">Village Sports Hub</string>
+    <string name="ground_calendar">Ground Calendar</string>
+    <string name="book_slot">Book a Slot</string>
+    <string name="challenge_board">Challenge Board</string>
+    <string name="score_wall">Score Wall</string>
+    <string name="team_profile">My Team</string>
+    <string name="post_challenge">Post a Challenge</string>
+    <string name="reply_challenge">Reply to Challenge</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment android:id="@+id/homeFragment"
+        android:name="com.kreedaankana.home.HomeFragment"
+        android:label="Home" />
+
+    <fragment android:id="@+id/groundCalendarFragment"
+        android:name="com.kreedaankana.calendar.GroundCalendarFragment"
+        android:label="Ground Calendar" />
+
+    <fragment android:id="@+id/challengeBoardFragment"
+        android:name="com.kreedaankana.challenge.ChallengeBoardFragment"
+        android:label="Challenge Board" />
+
+    <fragment android:id="@+id/scoreWallFragment"
+        android:name="com.kreedaankana.scores.ScoreWallFragment"
+        android:label="Score Wall" />
+
+    <fragment android:id="@+id/teamProfileFragment"
+        android:name="com.kreedaankana.profile.TeamProfileFragment"
+        android:label="My Team" />
+
+</navigation>
